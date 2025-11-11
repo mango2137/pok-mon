@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GameDex — Wyszukiwarka Pokémonów</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>🎮 GameDex</h1>
+    <input type="text" id="searchInput" placeholder="Wpisz nazwę Pokémona...">
+    <button id="searchBtn">Szukaj</button>
+  </header>
+
+  <main>
+    <section id="pokemonList" class="pokemon-list"></section>
+    <section id="pokemonDetails" class="pokemon-details"></section>
+  </main>
+
+  <div id="loader" class="loader hidden">
+    <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExNjRqejU3YXd5M2xyNzE3bDA2a3RpZGo2ZHpxYWRjbXV4bG1tZ2ZkMiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/0U7bWQK9s75PjRKcHz/giphy.gif" alt="Loading...">
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
